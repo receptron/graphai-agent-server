@@ -11,7 +11,7 @@ Express-based server for hosting GraphAI agents. Provides HTTP endpoints for run
 ```bash
 yarn lint       # Run ESLint on src/
 yarn format     # Format with Prettier
-yarn server     # Start the agent server (ts-node)
+yarn server     # Start the agent server (tsx)
 ```
 
 ## Architecture
